@@ -1,0 +1,13 @@
+St. Joseph’s Institute of Technology provides several facilities specifically for students in the Artificial Intelligence and Data Science department to support learning, research, and innovation. These facilities help students gain both theoretical knowledge and practical experience in modern technologies.
+
+The department provides specialized computer laboratories equipped with high-performance systems and high-speed internet connectivity. These labs allow students to practice programming, develop software applications, and work on data science and machine learning projects. Students use these laboratories for coding, implementing algorithms, analyzing datasets, and conducting experiments related to artificial intelligence and data analytics.
+
+The department also includes an Artificial Intelligence and Machine Learning laboratory, which is designed to help students work on advanced AI-based applications. In this lab, students learn how to build intelligent systems such as chatbots, recommendation systems, image recognition models, and predictive analytics solutions. The lab provides the environment and tools needed for experimenting with machine learning models and AI frameworks.
+
+Students of the department also have access to the central library of the college, which contains a wide collection of textbooks, research journals, technical magazines, and digital resources related to artificial intelligence, data science, programming, and computer science. The library supports students in their academic studies, project development, and research activities.
+
+The department regularly uses seminar halls and smart classrooms for conducting technical seminars, guest lectures, workshops, and industry expert sessions. These sessions help students stay updated with the latest developments in artificial intelligence, machine learning, and data science technologies.
+
+In addition, students are encouraged to use the innovation and project development facilities within the college to build real-world AI projects and participate in hackathons, technical competitions, and research presentations. These facilities help students improve their practical skills and gain hands-on experience with emerging technologies.
+
+Overall, the facilities available for the Artificial Intelligence and Data Science department at St. Joseph’s Institute of Technology help create a strong learning environment where students can develop technical knowledge, practical skills, and industry-ready expertise in artificial intelligence and data science.

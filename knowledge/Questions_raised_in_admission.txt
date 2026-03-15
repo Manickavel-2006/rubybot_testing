@@ -1,0 +1,299 @@
+1. Questions About the College
+1. How long has this college been established?
+
+St. Joseph’s Institute of Technology was established in 2011 with the objective of providing quality engineering education in Chennai. Over the years, the institution has developed strong academic programs, modern infrastructure, and placement training systems. Within a short span of time, the college has gained recognition for its disciplined academic environment and good placement opportunities.
+
+2. Is the college approved by AICTE?
+
+Yes, St. Joseph’s Institute of Technology is approved by the All India Council for Technical Education (AICTE). AICTE approval ensures that the college meets the required standards in terms of infrastructure, faculty qualification, academic curriculum, and student facilities.
+
+3. Is the college affiliated with Anna University?
+
+Yes, the college is affiliated with Anna University, Chennai. This means the curriculum, examination system, and degree certificate are governed by Anna University. Students graduating from SJIT receive an Anna University degree, which is widely recognized across India and abroad.
+
+4. What is the reputation of the college?
+
+SJIT has built a reputation as a growing engineering institution in Chennai, particularly known for its programs in Computer Science, Artificial Intelligence, and Information Technology. The college is appreciated for its academic discipline, supportive faculty, and placement training programs.
+
+5. Is the college accredited by NAAC?
+
+The institution follows NAAC accreditation standards and quality assurance frameworks, which focus on improving teaching quality, research development, student support, and infrastructure facilities.
+
+6. How many students study in the college?
+
+Currently, the college has more than 2000 students enrolled across different engineering departments including CSE, AI & DS, IT, ECE, Mechanical, Civil, and EEE.
+
+7. What is the campus size?
+
+The campus covers approximately 34 acres and includes academic buildings, laboratories, hostels, sports grounds, and student facilities.
+
+8. Is the college government or private?
+
+St. Joseph’s Institute of Technology is a private self-financing engineering college affiliated with Anna University.
+
+9. What is the college known for?
+
+The college is particularly known for:
+
+Strong computer-related programs
+
+Placement training programs
+
+Good academic discipline
+
+Growing focus on emerging technologies like Artificial Intelligence
+
+10. How long has the AI & Data Science course been offered?
+
+The Artificial Intelligence and Data Science program was introduced in response to the growing demand for AI professionals. The department focuses on modern technologies such as machine learning, data analytics, and intelligent systems.
+
+2. Questions About the Course / Department
+11. What subjects are included in the AI & Data Science course?
+
+Students study both computer science fundamentals and AI specialization subjects. Important subjects include:
+
+Programming (Python, C)
+
+Data Structures and Algorithms
+
+Database Management Systems
+
+Machine Learning
+
+Artificial Intelligence
+
+Data Mining
+
+Deep Learning
+
+Natural Language Processing
+
+Big Data Analytics
+
+Computer Vision
+
+These subjects help students develop the ability to analyze large datasets and build intelligent software systems.
+
+12. How difficult is this course?
+
+AI and Data Science is considered a challenging but highly rewarding field. Students need strong logical thinking, programming practice, and mathematical understanding. With proper guidance from faculty and regular practice, students can successfully complete the program.
+
+13. How many students are admitted each year?
+
+Typically, 60–120 students are admitted annually depending on the intake approved by Anna University.
+
+14. Are elective subjects available?
+
+Yes, students can choose elective subjects in advanced areas such as:
+
+Cloud Computing
+
+Blockchain Technology
+
+Data Visualization
+
+Artificial Neural Networks
+
+Internet of Things
+
+15. Is the syllabus updated regularly?
+
+Yes, since the college follows Anna University regulations, the syllabus is updated periodically to match current industry technologies.
+
+16. Does the course include practical training?
+
+Yes, practical learning is a major part of the course. Students perform lab experiments, mini projects, coding assignments, and final-year projects.
+
+17. Are industry-related subjects included?
+
+Yes, the curriculum includes subjects aligned with modern industry requirements, particularly in data science, artificial intelligence, and software engineering.
+
+18. Will students work on real-world projects?
+
+Yes, students develop real-world applications and projects, such as:
+
+Chatbots
+
+Image recognition systems
+
+Data analysis platforms
+
+Recommendation systems
+
+19. Are internships part of the program?
+
+Internships are strongly encouraged and students usually complete internships during summer vacations or semester breaks.
+
+20. What higher studies options are available?
+
+After completing the course, students can pursue:
+
+M.Tech in Artificial Intelligence
+
+MBA
+
+MS abroad
+
+Specialized certifications in Data Science or Machine Learning
+
+3. Questions About Faculty
+21. How experienced are the professors?
+
+The faculty members have several years of teaching and research experience in engineering and computer science fields.
+
+22. Are the faculty highly qualified?
+
+Many faculty members possess postgraduate degrees and PhDs in engineering and technology disciplines.
+
+23. Do professors have industry exposure?
+
+Some professors collaborate with industry professionals and participate in research projects and technical workshops.
+
+24. Are guest lectures conducted?
+
+Yes, the department regularly invites industry experts and technology professionals for guest lectures.
+
+25. How many faculty members are in the AI department?
+
+The department typically has 10–20 faculty members depending on the number of students.
+
+26. Is the student–teacher ratio good?
+
+Yes, the college maintains a healthy student–faculty ratio to ensure personalized attention.
+
+27. Are faculty available for doubt clarification?
+
+Yes, professors encourage students to ask questions and provide extra guidance after class hours.
+
+28. Do teachers guide students in projects?
+
+Yes, every project group is assigned a faculty mentor who guides students throughout the project development process.
+
+29. Are professors strict about attendance?
+
+Attendance rules follow Anna University regulations, so students must maintain the required attendance percentage.
+
+30. Do teachers guide research activities?
+
+Yes, students interested in research are encouraged to publish papers and present at technical conferences.
+
+4. Questions About Placements
+31. What is the placement percentage?
+
+The placement rate generally ranges between 75% and 90% depending on the year and department.
+
+32. Which companies visit the campus?
+
+Some companies that recruit students include:
+
+Amazon
+
+Cognizant
+
+Accenture
+
+Zoho
+
+Infosys
+
+TCS
+
+Wipro
+
+Juspay
+
+Cadence
+
+33. What is the highest salary package?
+
+The highest package has reached around ₹40 LPA in exceptional cases, typically offered by top technology companies.
+
+34. What is the average salary package?
+
+The average package for many students ranges between ₹4 LPA and ₹6 LPA.
+
+35. Are multinational companies visiting the campus?
+
+Yes, several multinational IT companies participate in campus placements.
+
+5. Placement Training
+
+The college provides structured placement training programs starting from the second or third year. Training includes:
+
+Aptitude training
+
+Coding practice sessions
+
+Mock interviews
+
+Group discussion training
+
+Resume preparation workshops
+
+Communication skill development
+
+Students are trained extensively to improve their technical and interpersonal skills, increasing their chances of securing good job offers.
+
+6. Internships
+
+Students are encouraged to take internships starting from second year onwards. Internships may be obtained through college industry partnerships, placement cell assistance, or student applications to companies. These internships help students gain real industry experience before graduation.
+
+7. Infrastructure
+
+SJIT provides strong infrastructure including:
+
+Advanced computer laboratories
+
+Artificial Intelligence laboratory
+
+Central library with digital resources
+
+Wi-Fi enabled campus
+
+Smart classrooms
+
+Research labs
+
+Auditorium and seminar halls
+
+Sports grounds and indoor facilities
+
+Separate hostels for boys and girls
+
+8. Student Life
+
+Students participate in various activities such as:
+
+Technical symposiums
+
+Hackathons
+
+Coding competitions
+
+Cultural festivals
+
+Sports tournaments
+
+Industrial visits
+
+These activities help students develop leadership skills, teamwork, and creativity.
+
+9. Safety and Discipline
+
+The campus maintains strict safety standards including:
+
+CCTV surveillance
+
+Security guards
+
+Anti-ragging policies
+
+Medical support
+
+Attendance monitoring
+
+Student grievance redressal system
+
+10. Fees and Financial Matters
+
+Engineering course fees vary depending on the admission category but generally range around ₹1.5 lakh to ₹2 lakh for the full course. Students can also apply for government scholarships, education loans, and financial aid schemes. Hostel and transport fees are charged separately based on the facilities chosen.

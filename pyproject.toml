@@ -1,0 +1,29 @@
+[project]
+name = "ruby"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "dotenv>=0.9.9",
+    "SpeechRecognition>=3.15.1",
+    "PyAudio>=0.2.14",
+    "pyttsx3>=2.99",
+    "langchain>=1.2.0",
+    "langchain-community>=0.4.1",
+    "langchain-groq>=0.1.0",
+    "langchain-openai>=1.1.6",
+    "langchain-huggingface>=0.2.0",
+    "langchain-text-splitters>=1.1.0",
+    "sentence-transformers>=2.2.0",
+    "pygame>=2.6.1",
+    "numpy>=1.26.0",
+    "yt-dlp>=2025.12.8",
+    "youtube-dl>=2021.12.17",
+    "faiss-cpu>=1.13.2",
+    "python-docx>=1.1.2",
+    "pillow>=11.0.0",
+    "pytesseract>=0.3.10",
+    "pyserial>=3.5",
+    "pypdf>=6.6.0",
+]
